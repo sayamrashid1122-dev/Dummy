@@ -1,0 +1,475 @@
+{
+  "subjects": [
+    {
+      "id": "physics",
+      "name": "Physics",
+      "icon": "⚛️",
+      "color": "#3498db",
+      "colorLight": "#ebf5fb",
+      "language": "en",
+      "totalMarks": 75,
+      "mcqMarks": 40,
+      "crqMarks": 13,
+      "erqMarks": 12,
+      "practicalMarks": 10,
+      "chapters": [
+        {
+          "id": "ph-ch10",
+          "number": 10,
+          "title": "Simple Harmonic Motion and Waves",
+          "topics": [
+            { "id": "10.1", "title": "Simple Harmonic Motion (SHM)", "slos": ["Define oscillatory motion, periodic motion, time period, frequency and amplitude", "Explain SHM with simple pendulum, ball and bowl examples", "State conditions necessary for SHM", "Draw forces acting on a displaced pendulum", "Solve word problems related to time period of a simple pendulum", "Describe that damping progressively reduces amplitude of oscillation"] },
+            { "id": "10.2", "title": "Waves, their Nature and Types", "slos": ["Describe wave motion as illustrated by vibrations in rope, slinky spring and water waves", "Describe that waves are means of energy transfer without transfer of matter", "Distinguish between mechanical and electromagnetic waves", "Identify transverse and longitudinal waves in mechanical media"] },
+            { "id": "10.3", "title": "Properties of Waves", "slos": ["Describe properties of waves such as reflection, refraction and diffraction with ripple tank"] },
+            { "id": "10.4", "title": "Characteristics of Waves", "slos": ["Define speed, frequency, wavelength, time period, amplitude, crest, trough, wave cycle, compression and rarefaction", "Derive equation V=fλ", "Solve word problems by applying f=1/T and V=fλ"] }
+          ],
+          "examWeight": { "mcqs": 4, "crqs": 0, "erqs": "6 marks (choose 1 from 2 with Sound)", "total": 14 }
+        },
+        {
+          "id": "ph-ch11",
+          "number": 11,
+          "title": "Sound",
+          "topics": [
+            { "id": "11.1", "title": "Sound Waves", "slos": ["Explain production of sound waves", "Describe the longitudinal nature of sound waves"] },
+            { "id": "11.2", "title": "Characteristics of Sound", "slos": ["Define pitch, loudness and quality of sound", "Describe effect of change in amplitude on loudness and frequency on pitch", "Define intensity and state its SI unit", "Describe intensity level of sound and its unit", "Solve word problems related to intensity level of sound"] },
+            { "id": "11.3", "title": "Noise Pollution", "slos": ["Describe nuisance", "Describe how reflection of sound produces echo", "Describe importance of acoustic protection"] },
+            { "id": "11.4", "title": "Audible Frequency Range", "slos": ["Describe audible frequency range", "Describe uses of ultrasound"] }
+          ],
+          "examWeight": { "mcqs": 4, "crqs": 0, "erqs": "6 marks (choose 1 from 2 with SHM & Waves)", "total": 14 }
+        },
+        {
+          "id": "ph-ch12",
+          "number": 12,
+          "title": "Geometrical Optics",
+          "topics": [
+            { "id": "12.1", "title": "Reflection of Light", "slos": ["Describe normal, angle of incidence, angle of reflection", "State laws of reflection of light"] },
+            { "id": "12.2", "title": "Image Location by Spherical Mirror Equation", "slos": ["Solve word problems using mirror formula"] },
+            { "id": "12.3", "title": "Refraction of Light", "slos": ["Describe angle of incidence and angle of refraction", "State laws of refraction", "Demonstrate passage of light through glass slab", "Solve word problems using Snell's law formulae", "Demonstrate passage of light through a glass prism"] },
+            { "id": "12.4", "title": "Total Internal Reflection", "slos": ["Define total internal reflection", "State conditions for total internal reflection", "Describe use in light propagation", "Describe relation between critical angle and refractive index", "Solve word problems related to critical angle and refractive index"] },
+            { "id": "12.5", "title": "Image Location by Lens Equation", "slos": ["Demonstrate light refraction through lenses", "Draw images at different positions for convex and concave lenses", "Solve word problems using lens formula"] },
+            { "id": "12.6", "title": "Magnifying Power and Resolving Power", "slos": ["Define power of a lens and its unit", "Define resolving power and magnifying power of lens"] },
+            { "id": "12.7", "title": "Compound Microscope", "slos": ["Define least distance of distinct vision", "Describe working and uses of simple microscope", "Draw ray diagram of simple microscope", "Determine magnifying power formula of simple microscope", "Describe working and uses of compound microscope", "Draw ray diagram of compound microscope"] },
+            { "id": "12.8", "title": "Telescope", "slos": ["Describe working and uses of telescope", "Draw ray diagram of telescope and mention its magnifying power"] },
+            { "id": "12.9", "title": "Defects in Human Eye", "slos": ["State short-sightedness and long-sightedness", "Draw ray diagrams for normal vision, short-sightedness, long-sightedness", "Describe correction using concave and convex lenses"] }
+          ],
+          "examWeight": { "mcqs": 5, "crqs": "3 marks (1 CRQ)", "erqs": 0, "total": 8 }
+        },
+        {
+          "id": "ph-ch13",
+          "number": 13,
+          "title": "Electrostatics",
+          "topics": [
+            { "id": "13.1", "title": "Electric Charge", "slos": ["Describe production and detection of electric charge", "Discuss potential dangers of electrostatic charges"] },
+            { "id": "13.2", "title": "Electrostatic Induction", "slos": ["Describe electrostatic charging by induction", "State positive and negative charges exist in nature"] },
+            { "id": "13.3", "title": "Electroscope", "slos": ["Describe construction and working principle of electroscope"] },
+            { "id": "13.4", "title": "Coulomb's Law", "slos": ["Explain Coulomb's law", "Solve word problems using Coulomb's law"] },
+            { "id": "13.5", "title": "Electric Field and its Intensity", "slos": ["Define electric field and electric field intensity", "Draw electric field lines for isolated charges"] },
+            { "id": "13.6", "title": "Electrostatic Potential", "slos": ["Describe concept of electrostatic potential", "Define the unit volt", "Describe potential difference"] },
+            { "id": "13.7", "title": "Applications of Electrostatic", "slos": ["Describe situations where static electricity is dangerous", "Discuss precautions for safe discharge", "Describe application in ink-jet printer and photocopier"] },
+            { "id": "13.8", "title": "Capacitors and Capacitance", "slos": ["Describe a capacitor", "Define capacitance and its SI unit", "Derive formula for capacitors in series and parallel", "Apply effective capacitance to solve problems"] },
+            { "id": "13.9", "title": "Different Types of Capacitors", "slos": ["Differentiate between fixed and variable capacitor"] }
+          ],
+          "examWeight": { "mcqs": 4, "crqs": 0, "erqs": "6 marks (choose 1 from 2 with Current Electricity)", "total": 14 }
+        },
+        {
+          "id": "ph-ch14",
+          "number": 14,
+          "title": "Current Electricity",
+          "topics": [
+            { "id": "14.1", "title": "Electric Current", "slos": ["Define electric current", "Differentiate between conventional and electronic current"] },
+            { "id": "14.2", "title": "Potential Difference and EMF", "slos": ["Differentiate between potential difference and EMF", "Investigate potential difference across circuit components"] },
+            { "id": "14.3", "title": "Ohm's Law", "slos": ["Describe Ohm's law and its limitations", "Define resistance and its SI unit", "Describe factors affecting resistance", "Distinguish between conductors and insulators"] },
+            { "id": "14.4", "title": "Electric Circuits", "slos": ["Define electrical circuits", "Describe characteristics of series and parallel resistors", "Derive effective resistance formulae", "Solve word problems on series and parallel circuits"] },
+            { "id": "14.5", "title": "I-V Characteristics", "slos": ["Draw and interpret I-V graphs for metallic conductor, filament lamp and thermistor"] },
+            { "id": "14.6", "title": "Electrical Power and Joule's Law", "slos": ["Describe electrical power", "Describe energy dissipation and Joule's law", "Apply E=IVt equations to solve problems", "Calculate cost of energy", "Distinguish between AC and DC"] },
+            { "id": "14.7", "title": "Uses of Circuit Components", "slos": ["Identify circuit components and their daily life uses"] },
+            { "id": "14.8", "title": "Measuring Instruments", "slos": ["Describe use of galvanometer, ammeter and voltmeter", "Demonstrate light bulb behaviour in series and parallel"] },
+            { "id": "14.9", "title": "Alternating Current (AC)", "slos": ["State functions of live, neutral and earth wires", "Explain why domestic supplies are connected in parallel"] },
+            { "id": "14.10", "title": "Safety Measures", "slos": ["Describe hazards of electricity", "Explain use of fuse, circuit breaker, earth wire"] }
+          ],
+          "examWeight": { "mcqs": 4, "crqs": 0, "erqs": "6 marks (choose 1 from 2 with Electrostatics)", "total": 14 }
+        },
+        {
+          "id": "ph-ch15",
+          "number": 15,
+          "title": "Electromagnetism",
+          "topics": [
+            { "id": "15.1", "title": "Magnetic Effect of Steady Current", "slos": ["Demonstrate electric current produces magnetic field"] },
+            { "id": "15.2", "title": "Force on Current Carrying Conductor", "slos": ["Describe force on current carrying conductor in magnetic field"] },
+            { "id": "15.3", "title": "Turning Effect on Current Carrying Coil", "slos": ["Describe torque using Fleming's left hand rule"] },
+            { "id": "15.4", "title": "DC Motor", "slos": ["Relate turning effect to DC motor action"] },
+            { "id": "15.5", "title": "Electromagnetic Induction", "slos": ["Describe experiment showing changing magnetic field induces EMF", "Describe factors affecting magnitude of induced EMF", "Describe that direction of induced EMF opposes the change"] },
+            { "id": "15.6", "title": "AC Generator", "slos": ["Describe simple form of AC generator"] },
+            { "id": "15.7", "title": "Induction", "slos": ["Describe self-induction and its units", "Describe mutual-induction and its units"] },
+            { "id": "15.8", "title": "Transformer", "slos": ["Explain transformer works on principle of mutual induction", "Describe purpose of transformers in AC circuits"] }
+          ],
+          "examWeight": { "mcqs": 5, "crqs": "3 marks (1 CRQ)", "erqs": 0, "total": 8 }
+        },
+        {
+          "id": "ph-ch16",
+          "number": 16,
+          "title": "Introductory Electronics",
+          "topics": [
+            { "id": "16.1", "title": "Thermionic Emission", "slos": ["Explain process of thermionic emission"] },
+            { "id": "16.2", "title": "Electron Gun and Cathode Rays", "slos": ["Describe construction and use of electron gun"] },
+            { "id": "16.3", "title": "Deflection of Electron by Electric Field", "slos": ["Describe effect of electric field on electron beam"] },
+            { "id": "16.4", "title": "Deflection of Electron by Magnetic Field", "slos": ["Describe effect of magnetic field on electron beam"] },
+            { "id": "16.5", "title": "Cathode Ray Oscilloscope", "slos": ["Describe basic principle and uses of CRO"] },
+            { "id": "16.6", "title": "Introduction to Electronics", "slos": ["Explain importance of electronics"] },
+            { "id": "16.7", "title": "Analogue and Digital Electronics", "slos": ["Differentiate between analogue and digital electronics", "Describe digital signals carry more information", "State basic operations of digital electronics"] },
+            { "id": "16.8", "title": "Logic Gates", "slos": ["Identify and draw symbols for NOT, OR, AND, NOR, NAND gates", "State action in truth table form", "Describe simple uses of logic gates"] }
+          ],
+          "examWeight": { "mcqs": 5, "crqs": "2 marks (1 CRQ)", "erqs": 0, "total": 7 }
+        },
+        {
+          "id": "ph-ch17",
+          "number": 17,
+          "title": "Information and Communication Technology",
+          "topics": [
+            { "id": "17.1", "title": "Components of IT", "slos": ["Describe IT and its components: hardware, software, data, procedure and people"] },
+            { "id": "17.2", "title": "Flow of Information", "slos": ["Describe transmission of electric signals, radio waves, light signals through optical fibres"] },
+            { "id": "17.3", "title": "Communication Technology", "slos": ["Describe uses of fax, cell phone, photo phone and computer", "State purpose of emails and internet"] },
+            { "id": "17.4", "title": "Storing Information", "slos": ["Describe use of storage devices"] },
+            { "id": "17.5", "title": "Handling Information", "slos": ["Identify functions of word processing, data managing, monitoring and controlling"] }
+          ],
+          "examWeight": { "mcqs": 4, "crqs": "2 marks (1 CRQ)", "erqs": 0, "total": 6 }
+        },
+        {
+          "id": "ph-ch18",
+          "number": 18,
+          "title": "Radioactivity",
+          "topics": [
+            { "id": "18.1", "title": "Atom and Atomic Nucleus", "slos": ["Describe Rutherford's nuclear model", "Describe composition of nucleus", "Explain proton number distinguishes elements", "Show nuclides using proton number and nucleon number notation"] },
+            { "id": "18.2", "title": "Natural Radioactivity", "slos": ["Explain some nuclei are unstable", "Describe three types of radiation (α, β, γ)", "State nature, ionizing effects and penetrating abilities", "Explain element may change when radioactivity occurs"] },
+            { "id": "18.3", "title": "Natural Transmutations", "slos": ["Show changes in nucleus by symbolic equations for alpha and beta emission"] },
+            { "id": "18.4", "title": "Background Radiation", "slos": ["Describe random radioactive emissions", "Explain background radiation and its sources"] },
+            { "id": "18.5", "title": "Half-Life", "slos": ["Explain meaning of half-life", "Calculate half-life and draw decay curves"] },
+            { "id": "18.6", "title": "Radio Isotopes", "slos": ["Describe radio isotopes and their uses", "Describe carbon dating process"] },
+            { "id": "18.7", "title": "Fission and Fusion", "slos": ["Describe processes and applications of fission and fusion"] },
+            { "id": "18.8", "title": "Hazards and Safety Measures", "slos": ["Describe hazards of radioactive materials"] }
+          ],
+          "examWeight": { "mcqs": 5, "crqs": "3 marks (1 CRQ)", "erqs": 0, "total": 8 }
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "icon": "🧪",
+      "color": "#e74c3c",
+      "colorLight": "#fdedec",
+      "language": "en",
+      "totalMarks": 75,
+      "mcqMarks": 40,
+      "crqMarks": 13,
+      "erqMarks": 12,
+      "practicalMarks": 10,
+      "chapters": [
+        {
+          "id": "ch-ch09",
+          "number": 9,
+          "title": "Chemical Equilibrium",
+          "topics": [
+            { "id": "9.1", "title": "Reversible Reactions and Dynamic Equilibrium", "slos": ["Define chemical equilibrium in terms of reversible reaction", "Define dynamic equilibrium", "Show forward and reverse reactions using chemical equations", "Describe macroscopic characteristics of forward/reverse reactions and dynamic equilibrium"] },
+            { "id": "9.2", "title": "Law of Mass Action and Thermal Reactions", "slos": ["State the law of mass action", "Differentiate between exothermic and endothermic reactions", "Draw energy profile diagrams"] },
+            { "id": "9.3", "title": "Equilibrium Constant and Le Chatelier's Principle", "slos": ["Derive equilibrium constant expression and its units", "Determine equilibrium constant expression of a reaction", "Predict direction using QC and KC", "Predict direction using molar concentration", "Describe conditions for equilibrium", "State Le Chatelier's principle", "Determine effect of catalyst, temperature, pressure and concentration"] }
+          ],
+          "examWeight": { "mcqs": 5, "crqs": "4 marks (1 CRQ)", "erqs": 0, "total": 9 }
+        },
+        {
+          "id": "ch-ch10",
+          "number": 10,
+          "title": "Acids, Bases and Salts",
+          "topics": [
+            { "id": "10.1", "title": "Concepts of Acids and Bases", "slos": ["Exemplify Arrhenius acids and bases", "State Brønsted-Lowry theory", "Classify using Brønsted-Lowry theory", "Discuss limitations of Arrhenius and Brønsted-Lowry", "State Lewis concept", "Classify as Lewis acids or bases", "Describe amphoteric nature of water"] },
+            { "id": "10.2", "title": "Properties of Acids and Bases", "slos": ["Describe physical properties", "Describe chemical properties of acids and bases"] },
+            { "id": "10.3", "title": "Strengths of Acids and Bases", "slos": ["Exemplify acidity of bases and basicity of acids", "Exemplify strong and weak acids and bases"] },
+            { "id": "10.4", "title": "Applications of Acids and Bases", "slos": ["Describe uses in home and industries", "Describe glass and metal etching"] },
+            { "id": "10.5", "title": "pH Scale", "slos": ["Define pH", "Discuss use of pH paper and meter", "Classify solutions as neutral, acidic or basic", "Calculate pH and pOH"] },
+            { "id": "10.6", "title": "Acid Base Titration", "slos": ["Solve problems based on acid-base titrations", "Write and balance neutralisation reactions"] },
+            { "id": "10.7", "title": "Salts", "slos": ["Define salts", "Describe properties of salts", "Describe methods of preparing soluble and insoluble salts", "Exemplify types of salts", "Discuss uses of salts"] }
+          ],
+          "examWeight": { "mcqs": 5, "crqs": 0, "erqs": "6 marks (choose 1 from 2 with Hydrocarbons)", "total": 16 }
+        },
+        {
+          "id": "ch-ch11",
+          "number": 11,
+          "title": "Organic Chemistry",
+          "topics": [
+            { "id": "11.1", "title": "Organic Compounds", "slos": ["Discuss general characteristics", "Explain diversity and magnitude", "List sources", "Recognise uses in daily life"] },
+            { "id": "11.2", "title": "Classification of Organic Compounds", "slos": ["Classify into acyclic and cyclic", "Identify straight chain hydrocarbons up to ten carbon atoms"] },
+            { "id": "11.3", "title": "Alkanes and Alkyl Groups", "slos": ["List names of straight chain alkanes up to decane", "Illustrate formation of alkyl groups"] },
+            { "id": "11.4", "title": "Homologous Series and Isomerism", "slos": ["Describe homologous series and characteristics", "Define isomerism and its types", "Describe chain isomerism", "Draw chain isomers up to five carbon atoms"] },
+            { "id": "11.5", "title": "Functional Groups", "slos": ["Define functional group", "Classify organic compounds by functional groups", "Identify functional groups using structural formula", "Determine compounds using chemical tests"] }
+          ],
+          "examWeight": { "mcqs": 5, "crqs": "3 marks (1 CRQ)", "erqs": 0, "total": 8 }
+        },
+        {
+          "id": "ch-ch12",
+          "number": 12,
+          "title": "Hydrocarbons",
+          "topics": [
+            { "id": "12.1", "title": "Nomenclature", "slos": ["Discuss need for systematic naming", "Apply IUPAC system for naming up to seven carbon atoms"] },
+            { "id": "12.2", "title": "Saturated and Unsaturated Hydrocarbons", "slos": ["Define hydrocarbons", "Distinguish between saturated and unsaturated", "Differentiate between alkynes and alkenes"] },
+            { "id": "12.3", "title": "Structural and Electronic Formulae", "slos": ["Draw structural and electronic formulae up to five carbon atoms"] },
+            { "id": "12.4", "title": "Uses of Hydrocarbons", "slos": ["Explain use as fuel and feedstock in industry"] },
+            { "id": "12.5", "title": "Alkanes", "slos": ["Describe structure of alkane", "Describe preparation, properties and uses of methane", "Describe combustion provides energy", "Show preparation using chemical equations"] },
+            { "id": "12.6", "title": "Alkenes", "slos": ["Describe plane and angles in alkenes", "Describe physical properties of ethene", "Show preparation using chemical equations"] },
+            { "id": "12.7", "title": "Alkynes", "slos": ["Describe preparation, properties and uses of ethyne", "Explain ethyne as acid and energy producing", "Show preparation using chemical equations"] },
+            { "id": "12.8", "title": "Reactions of Alkanes, Alkenes and Alkynes", "slos": ["Show halogenation reactions", "Show oxidation with KMnO4", "Differentiate ethene and ethyne using silver nitrate test"] }
+          ],
+          "examWeight": { "mcqs": 5, "crqs": 0, "erqs": "6 marks (choose 1 from 2 with Acids, Bases & Salts)", "total": 16 }
+        },
+        {
+          "id": "ch-ch13",
+          "number": 13,
+          "title": "Biochemistry",
+          "topics": [
+            { "id": "13.1", "title": "Carbohydrates", "slos": ["Define carbohydrates", "Classify into mono-, oligo- and polysaccharides", "Compare solubility of starch and glucose", "Describe medicinal use of dextrose"] },
+            { "id": "13.2", "title": "Proteins", "slos": ["Define proteins", "Describe peptide linkage", "Describe structural features", "Explain denaturing of proteins"] },
+            { "id": "13.3", "title": "Enzymes", "slos": ["Define enzymes", "Describe commercial uses"] },
+            { "id": "13.4", "title": "Lipids", "slos": ["Define lipids", "Differentiate fats and oil", "Explain hydrogenation of vegetable oil"] },
+            { "id": "13.5", "title": "Nucleic Acids", "slos": ["Define nucleic acids", "Describe importance", "Describe structural features of DNA and RNA"] },
+            { "id": "13.6", "title": "Vitamins", "slos": ["Describe vitamins", "Classify by solubility", "List sources, functions and deficiency diseases"] },
+            { "id": "13.7", "title": "Biologically Important Minerals", "slos": ["Exemplify micro and macro-minerals", "Describe role of calcium and zinc"] },
+            { "id": "13.8", "title": "Sources and Uses", "slos": ["List sources of biomolecules", "Discuss importance for humans", "Discuss importance of agricultural and nutritional sciences"] }
+          ],
+          "examWeight": { "mcqs": 5, "crqs": "3 marks (1 CRQ)", "erqs": 0, "total": 8 }
+        },
+        {
+          "id": "ch-ch14",
+          "number": 14,
+          "title": "Environmental Chemistry I: Atmosphere",
+          "topics": [
+            { "id": "14.1", "title": "Environmental Spheres", "slos": ["Define environmental chemistry", "Differentiate among lithosphere, hydrosphere, biosphere and atmosphere"] },
+            { "id": "14.2", "title": "Layers of Atmosphere", "slos": ["State composition of atmosphere", "Describe different layers", "Differentiate between stratosphere and troposphere"] },
+            { "id": "14.3", "title": "Air Pollutants", "slos": ["List primary and secondary air pollutants", "Describe sources and effects", "Exemplify air pollution from waste incineration", "Recommend strategies to control air pollution"] },
+            { "id": "14.4", "title": "Acid Rain and its Effects", "slos": ["Describe acid rain and its effects"] },
+            { "id": "14.5", "title": "Ozone Depletion", "slos": ["Explain ozone formation", "Describe ozone depletion and effects", "List uses of ozone"] },
+            { "id": "14.6", "title": "Global Warming", "slos": ["Define greenhouse effect", "Explain global warming and its effects"] }
+          ],
+          "examWeight": { "mcqs": 5, "crqs": 0, "erqs": "6 marks (choose 1 from 2 with Water)", "total": 16 }
+        },
+        {
+          "id": "ch-ch15",
+          "number": 15,
+          "title": "Environmental Chemistry II: Water",
+          "topics": [
+            { "id": "15.1", "title": "Properties of Water", "slos": ["Describe composition and properties of water", "Describe occurrence in environment", "Explain importance in environment and industry"] },
+            { "id": "15.2", "title": "Water as Solvent", "slos": ["Describe unique properties making water a universal solvent"] },
+            { "id": "15.3", "title": "Soft and Hard Water", "slos": ["Differentiate among soft, temporary and permanent hard water", "Describe methods for eliminating hardness", "Explain why hard water hampers soap cleansing"] },
+            { "id": "15.4", "title": "Water Pollution", "slos": ["Recognise water pollutants", "Describe effects of wastes on life", "Explain importance of water treatment", "Compare raw water and sewage treatment", "Explain use of chlorine in swimming pools"] },
+            { "id": "15.5", "title": "Water Borne Diseases", "slos": ["Describe causes, symptoms and prevention of water borne diseases"] }
+          ],
+          "examWeight": { "mcqs": 5, "crqs": "3 marks (1 CRQ)", "erqs": "6 marks (choose 1 from 2 with Atmosphere)", "total": 8 }
+        },
+        {
+          "id": "ch-ch16",
+          "number": 16,
+          "title": "Chemical Industries",
+          "topics": [
+            { "id": "16.1", "title": "Industries and Metallurgical Operations", "slos": ["Relate chemistry to careers in industry", "Describe metallurgical operations"] },
+            { "id": "16.2", "title": "Extraction of Metals", "slos": ["Describe extraction of iron", "Differentiate between iron and steel", "Describe extraction and refining of copper", "Describe extraction of aluminium"] },
+            { "id": "16.3", "title": "Manufacturing of Mineral Acids", "slos": ["Describe manufacturing of sulphuric acid by Contact process", "Describe manufacturing of nitric acid by Ostwald process"] },
+            { "id": "16.4", "title": "Solvay Process", "slos": ["Describe basic reactions for sodium carbonate by Solvay process", "Explain using flow sheet diagram"] },
+            { "id": "16.5", "title": "Ammonia and its Uses", "slos": ["Describe manufacturing of ammonia by Haber process", "State composition and uses of urea", "Explain manufacturing of urea using flow sheet diagram", "Discuss synthetic vs natural fertilisers"] },
+            { "id": "16.6", "title": "Petroleum Industry", "slos": ["Define petroleum", "State composition of petroleum and natural gas", "Explain formation", "Describe fractional distillation", "Discuss fire extinguishing methods"] }
+          ],
+          "examWeight": { "mcqs": 5, "crqs": 0, "erqs": "6 marks (choose 1 from 2 with Atmosphere)", "total": 16 }
+        }
+      ]
+    },
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "icon": "📐",
+      "color": "#2ecc71",
+      "colorLight": "#eafaf1",
+      "language": "en",
+      "totalMarks": 75,
+      "mcqMarks": 45,
+      "crqMarks": 30,
+      "erqMarks": 0,
+      "practicalMarks": 0,
+      "chapters": [
+        { "id": "ma-ch14", "number": 14, "title": "Basic Statistics", "topics": [
+          { "id": "14.1", "title": "Frequency Distribution and Graphs", "slos": ["Construct grouped frequency table", "Draw and interpret bar charts and histograms", "Draw and interpret frequency curve and polygon", "Draw and interpret pie-chart"] },
+          { "id": "14.2", "title": "Cumulative Frequency Distribution", "slos": ["Construct cumulative frequency table", "Draw and interpret cumulative frequency curve and polygon"] },
+          { "id": "14.3", "title": "Measures of Central Tendency", "slos": ["Calculate arithmetic mean, weighted mean, median and mode for ungrouped data", "Calculate arithmetic mean, median and mode for grouped data", "Find median and mode graphically", "Describe properties of arithmetic mean", "Apply properties to solve problems"] },
+          { "id": "14.4", "title": "Measures of Dispersion", "slos": ["Calculate range, variance and standard deviation for grouped and ungrouped data"] }
+        ], "examWeight": { "mcqs": 6, "crqs": "3 marks (1 CRQ)", "total": 9 } },
+        { "id": "ma-ch15", "number": 15, "title": "Algebraic Manipulation", "topics": [
+          { "id": "15.1", "title": "HCF and LCM", "slos": ["Find HCF and LCM using factorisation", "Find HCF and LCM using division", "Apply HCF, LCM relationship in solving problems"] },
+          { "id": "15.2", "title": "Basic Operations on Algebraic Fractions", "slos": ["Simplify algebraic fractional expressions"] },
+          { "id": "15.3", "title": "Square Root of Algebraic Expressions", "slos": ["Calculate square root by factorisation", "Calculate square root by division"] }
+        ], "examWeight": { "mcqs": 7, "crqs": "4 marks (choose 1 from 2 with Partial Fractions)", "total": 11 } },
+        { "id": "ma-ch16", "number": 16, "title": "Partial Fractions", "topics": [
+          { "id": "16.1", "title": "Proper and Improper Rational Fractions", "slos": ["Distinguish between proper and improper rational fractions"] },
+          { "id": "16.2", "title": "Resolution into Partial Fractions", "slos": ["Convert algebraic fractions with non-repeated and repeated linear factors"] }
+        ], "examWeight": { "mcqs": 0, "crqs": "4 marks (choose 1 from 2 with Algebraic Manipulation)", "total": 11 } },
+        { "id": "ma-ch17", "number": 17, "title": "Linear Equations and Inequalities", "topics": [
+          { "id": "17.1", "title": "Linear Equations", "slos": ["Define linear equation in one variable", "Solve linear equation with real coefficients", "Convert equations with radicals to linear form", "Solve word problems based on linear equations"] },
+          { "id": "17.2", "title": "Equations involving Absolute Value", "slos": ["Define absolute value", "Solve equations involving absolute value"] },
+          { "id": "17.3", "title": "Linear Inequalities", "slos": ["Define inequalities", "Describe properties of inequalities"] },
+          { "id": "17.4", "title": "Solving Linear Inequalities", "slos": ["Solve linear inequalities with real coefficients", "Represent solutions on number line", "Solve inequalities involving absolute value", "Illustrate solutions on number line"] }
+        ], "examWeight": { "mcqs": 6, "crqs": "3 marks (choose 1 from 2)", "total": 9 } },
+        { "id": "ma-ch18", "number": 18, "title": "Linear Graphs and their Applications", "topics": [
+          { "id": "18.1", "title": "Cartesian Plane and Linear Graphs", "slos": ["Identify ordered pairs", "Describe Cartesian plane", "Locate ordered pairs in rectangular plane", "Draw geometrical shapes by joining points", "Construct table for linear equation", "Draw graph of linear equations", "Draw graph of y=c and x=a", "Draw graph from table of discrete values", "Solve problems related to linear graphs"] },
+          { "id": "18.2", "title": "Conversion Graphs", "slos": ["Interpret conversion graph", "Convert quantities using conversion graphs"] },
+          { "id": "18.3", "title": "Simultaneous Linear Equations", "slos": ["Solve simultaneous equations algebraically and graphically", "Solve word problems with two variables"] }
+        ], "examWeight": { "mcqs": 3, "crqs": "3 marks (1 CRQ)", "total": 6 } },
+        { "id": "ma-ch19", "number": 19, "title": "Quadratic Equations", "topics": [
+          { "id": "19.1", "title": "Quadratic Equations", "slos": ["Distinguish quadratic from other equations", "Convert to standard form"] },
+          { "id": "19.2", "title": "Solution of Quadratic Equations", "slos": ["Solve by factorisation", "Solve by completing the square"] },
+          { "id": "19.3", "title": "Quadratic Formula", "slos": ["Derive quadratic formula", "Find discriminant", "Determine nature of roots", "Solve using quadratic formula", "Solve word problems"] }
+        ], "examWeight": { "mcqs": 4, "crqs": "3 marks (1 CRQ)", "total": 7 } },
+        { "id": "ma-ch20", "number": 20, "title": "Introduction to Coordinate Geometry", "topics": [
+          { "id": "20.1", "title": "Distance Formula", "slos": ["Describe coordinate geometry", "Prove distance formula", "Find distance between two points"] },
+          { "id": "20.2", "title": "Collinear Points", "slos": ["Distinguish collinear and non-collinear points", "Show collinearity using distance formula", "Use distance formula to show triangle types", "Use distance formula to show quadrilateral types"] },
+          { "id": "20.3", "title": "Mid-Point Formula", "slos": ["Find midpoint of line segment", "Solve related problems"] }
+        ], "examWeight": { "mcqs": 2, "crqs": "3 marks (1 CRQ)", "total": 5 } },
+        { "id": "ma-ch21", "number": 21, "title": "Introduction to Trigonometry", "topics": [
+          { "id": "21.1", "title": "Measurement of an Angle", "slos": ["Describe sexagesimal system", "Convert DMS to decimal and vice versa"] },
+          { "id": "21.2", "title": "Length of Circular Arc", "slos": ["Define radian", "Convert degree to radian and vice versa", "Derive l=rθ", "Apply l=rθ to solve problems", "Prove area of sector formula", "Apply area formula"] },
+          { "id": "21.3", "title": "Trigonometric Ratios", "slos": ["Identify quadrants and quadrantal angles", "Calculate trigonometric ratios for 30°, 45°, 60°", "Identify signs in different quadrants"] },
+          { "id": "21.4", "title": "Trigonometric Identities", "slos": ["Prove fundamental trigonometric identities", "Prove relations using identities"] },
+          { "id": "21.5", "title": "Angle of Elevation and Depression", "slos": ["Illustrate angle of elevation and depression", "Solve word problems in right-angled triangles"] }
+        ], "examWeight": { "mcqs": 10, "crqs": "4 marks (choose 1 from 2 with Pythagoras)", "total": 14 } },
+        { "id": "ma-ch22", "number": 22, "title": "Pythagoras' Theorem", "topics": [
+          { "id": "22.1", "title": "Pythagoras' Theorem", "slos": ["Apply Pythagoras' theorem to solve problems", "Apply converse of Pythagoras' theorem"] }
+        ], "examWeight": { "mcqs": 0, "crqs": "4 marks (choose 1 from 2 with Trigonometry)", "total": 14 } },
+        { "id": "ma-ch23", "number": 23, "title": "Chords of a Circle", "topics": [
+          { "id": "23.1", "title": "Chords of a Circle", "slos": ["Apply theorems about circles, chords, perpendiculars and congruent chords"] }
+        ], "examWeight": { "mcqs": 7, "crqs": "4 marks (choose 1 from 2)", "total": 11 } },
+        { "id": "ma-ch24", "number": 24, "title": "Tangent to a Circle", "topics": [
+          { "id": "24.1", "title": "Tangent to a Circle", "slos": ["Apply theorems about tangents, radial segments and external tangents"] }
+        ], "examWeight": { "mcqs": 0, "crqs": "4 marks (choose 1 from 2 with Chords)", "total": 11 } },
+        { "id": "ma-ch25", "number": 25, "title": "Chords and Arcs", "topics": [
+          { "id": "25.1", "title": "Chords and Arcs", "slos": ["Apply theorems about congruent arcs, equal chords and subtended angles"] }
+        ], "examWeight": { "mcqs": 0, "crqs": 0, "total": 0 } },
+        { "id": "ma-ch26", "number": 26, "title": "Angle in a Segment of a Circle", "topics": [
+          { "id": "26.1", "title": "Angle in a Segment", "slos": ["Apply theorems about central angles, inscribed angles and supplementary angles in cyclic quadrilaterals"] }
+        ], "examWeight": { "mcqs": 0, "crqs": 0, "total": 0 } },
+        { "id": "ma-ch27", "number": 27, "title": "Practical Geometry – Circles", "topics": [
+          { "id": "27.1", "title": "Construction of Circle", "slos": ["Find centre of given circle", "Draw circle through three non-collinear points"] },
+          { "id": "27.2", "title": "Circles Attached to Polygons", "slos": ["Draw circumscribed and inscribed circles about triangles", "Draw escribed circles", "Draw circumscribed and inscribed equilateral triangles, squares and hexagons"] },
+          { "id": "27.3", "title": "Tangents to the Circle", "slos": ["Draw tangent from point on circumference and outside", "Draw direct and transverse common tangents"] }
+        ], "examWeight": { "mcqs": 0, "crqs": "3 marks (1 CRQ)", "total": 3 } }
+      ]
+    },
+    {
+      "id": "computer-science",
+      "name": "Computer Science",
+      "icon": "💻",
+      "color": "#9b59b6",
+      "colorLight": "#f4ecf7",
+      "language": "en",
+      "totalMarks": 75,
+      "chapters": [
+        { "id": "cs-ch08", "number": 8, "title": "Programming Basics (C Language)", "topics": [
+          { "id": "8.3", "title": "Programming Basics", "slos": ["Define header files", "Describe structure of a C program", "Describe purpose of comments"] },
+          { "id": "8.4", "title": "Constants and Variables", "slos": ["Differentiate between constant and variable", "List rules for variable names", "Define data types (integer, float, char)", "Write code to declare and initialise variables", "Write program for implicit and explicit typecasting"] }
+        ] },
+        { "id": "cs-ch09", "number": 9, "title": "Input and Output Handling in C", "topics": [
+          { "id": "9.1", "title": "Input and Output Functions", "slos": ["Apply output functions putchar(), puts(), printf()", "Write programs with format specifiers", "Write programs with input functions scanf(), getch(), getche(), getchar(), gets()", "Define escape sequence", "Write programs using escape sequences"] },
+          { "id": "9.2", "title": "Operators in C Language", "slos": ["Write programs with arithmetic operators", "Convert expressions to C code", "Use assignment and compound assignment operators", "Use increment and decrement operators", "Use relational operators", "Use logical operators", "Differentiate assignment and equal to operators", "Differentiate unary and binary operators", "Use conditional (ternary) operator", "Apply order of precedence"] }
+        ] },
+        { "id": "cs-ch10", "number": 10, "title": "Control Structure", "topics": [
+          { "id": "10.1", "title": "Control Structure", "slos": ["Define control and conditional statements", "Write if statement structure and programs", "Write if-else statement structure and programs", "Write if-else-if statement structure and programs", "Write switch statement structure and programs", "Describe advantages and disadvantages of switch statement"] }
+        ] },
+        { "id": "cs-ch11", "number": 11, "title": "Loop Structure", "topics": [
+          { "id": "11.1", "title": "Loop Structure", "slos": ["Differentiate among three types of loops", "Write for loop structure and programs", "Write while loop structure and programs", "Write do while loop structure and programs", "Write output of given programs with loops", "Use break and continue statements"] }
+        ] },
+        { "id": "cs-ch12", "number": 12, "title": "Computer Logic and Gates", "topics": [
+          { "id": "12.1", "title": "Data Representation", "slos": ["Show binary data representation using binary pulses"] },
+          { "id": "12.2", "title": "Logic Gates", "slos": ["Define digital logic and logic gates", "Differentiate sequential and combinational circuits", "Define truth table", "Explain AND, OR, NOT, NAND, NOR, XOR, XNOR gates", "Identify logic gates from truth tables", "Construct truth tables for logic circuits", "Construct logic circuit for real life problems"] },
+          { "id": "12.3", "title": "Karnaugh Map", "slos": ["Simplify two and three variable Boolean functions using K-map"] }
+        ] },
+        { "id": "cs-ch13", "number": 13, "title": "Office Automation II (MS Excel)", "topics": [
+          { "id": "13.1", "title": "Spreadsheet", "slos": ["Apply basic tools on spreadsheet", "Format spreadsheet", "Apply functions and formulae (SUM, AVERAGE, COUNT, MIN, MAX)", "Represent data graphically", "Show data manipulation and formatting"] }
+        ] },
+        { "id": "cs-ch14", "number": 14, "title": "Computer Security and Ethics", "topics": [
+          { "id": "14.1", "title": "Introduction to Computer Security", "slos": ["Explain importance of computer security", "Explain cybercrime, hacking and cracking", "Differentiate types of hackers", "Differentiate types of malware"] },
+          { "id": "14.2", "title": "Computer Viruses", "slos": ["Discuss how malware spreads", "Identify symptoms of malware attack", "Identify precautions against malware"] },
+          { "id": "14.3", "title": "Authentication Mechanisms", "slos": ["Differentiate authentication and authorisation", "Differentiate 2FA and MFA", "Describe authentication methodologies"] }
+        ] }
+      ]
+    },
+    {
+      "id": "islamiyat",
+      "name": "Islamiyat",
+      "nameUrdu": "اسلامیات",
+      "icon": "☪️",
+      "color": "#1abc9c",
+      "colorLight": "#e8f8f5",
+      "language": "ur",
+      "totalMarks": 50,
+      "mcqMarks": 30,
+      "crqMarks": 14,
+      "erqMarks": 6,
+      "chapters": [
+        { "id": "is-ch05", "number": 5, "title": "قرآن مجید", "titleEn": "The Holy Quran", "topics": [
+          { "id": "5.1", "title": "تعارف", "titleEn": "Introduction", "slos": ["مکی و مدنی سورتوں کی خصوصیات", "ترتیبِ توقیفی", "قرآن مجید اللہ تعالیٰ کی آخری کتاب", "حفاظتِ قرآن"] },
+          { "id": "5.2", "title": "منتخب آیات (11 تا 20)", "titleEn": "Selected Ayaat (11-20)", "slos": ["شانِ نزول", "الفاظ کے معانی", "تشریح", "مرکزی تعلیم", "اخلاقی تعلیمات اور اقدار", "انفرادی و اجتماعی زندگی کے اطلاقات"] }
+        ], "examWeight": { "mcqs": 11, "crqs": "5 marks (1 CRQ)", "total": 16 } },
+        { "id": "is-ch06", "number": 6, "title": "حدیث شریف", "titleEn": "Hadith", "topics": [
+          { "id": "6.1", "title": "اہمیتِ حدیث", "titleEn": "Importance of Hadith", "slos": ["حدیث اور سنت کا فرق", "فہمِ قرآن کے لیے حدیث کی ضرورت", "احادیث پر عمل کے اثرات"] },
+          { "id": "6.2", "title": "منتخب احادیث (13 تا 25)", "titleEn": "Selected Ahadith (13-25)", "slos": ["الفاظ کے معانی", "کلیدی پیغامات", "باہمی تعلق", "اخلاقی اور سماجی زندگی کے اسباق", "معاشرے میں اطلاقات"] }
+        ], "examWeight": { "mcqs": 6, "crqs": "4 marks (1 CRQ)", "total": 10 } },
+        { "id": "is-ch07", "number": 7, "title": "موضوعاتی مطالعہ", "titleEn": "Thematic Study", "topics": [
+          { "id": "7.1", "title": "ایمانیات - عقیدہ توحید", "titleEn": "Beliefs - Tawheed", "slos": ["عقیدہ توحید کے اثرات", "توحید کے تقاضے"] },
+          { "id": "7.2", "title": "عقیدہ ختمِ نبوت", "titleEn": "Finality of Prophethood", "slos": ["ختمِ نبوت کی تعریف", "ختمِ نبوت کی اہمیت", "ذمہ داریاں", "ختمِ نبوت اور تکمیلِ دین", "تعلیمات پر عمل"] },
+          { "id": "7.3", "title": "سیرتِ طیبہ - غزوات", "titleEn": "Life of Prophet (PBUH) - Battles", "slos": ["غزوہ اور سریہ کی تعریف", "غزوات کے اصول", "غزوہ بدر، اُحد، احزاب اور خیبر", "نتائج و اثرات"] },
+          { "id": "7.4", "title": "خصائل و شمائلِ نبوی", "titleEn": "Characteristics of Prophet (PBUH)", "slos": ["خصائل و شمائل کی تعریف", "اخلاقِ کریمہ، انداز گفتگو، بچوں سے شفقت", "خصائل و شمائل پر عمل"] },
+          { "id": "7.5", "title": "صحابہ کرام و عشرہ مبشرہ", "titleEn": "Companions & Ashrah Mubasharah", "slos": ["صحابی کی تعریف", "فضائلِ صحابہ", "عشرہ مبشرہ کے نام", "خدمات"] },
+          { "id": "7.6", "title": "اسلام میں خاندان کی اہمیت", "titleEn": "Importance of Family in Islam", "slos": ["عائلی زندگی", "اسلام میں خاندان کا تصور", "زوجین کے حقوق و فرائض", "اچھے تعلقات"] },
+          { "id": "7.7", "title": "عفت و حیا", "titleEn": "Chastity and Modesty", "slos": ["عفت و حیا کے معنی", "قرآن و حدیث کی روشنی میں", "انفرادی و اجتماعی زندگی میں اطلاق", "تجزیہ"] }
+        ], "examWeight": { "mcqs": 10, "crqs": "5 marks (1 CRQ)", "erqs": "6 marks (choose 1 from 2)", "total": 21 } },
+        { "id": "is-ch08", "number": 8, "title": "ہدایت کے سرچشمے / مشاہیرِ اسلام", "titleEn": "Islamic Personalities", "topics": [
+          { "id": "8.1", "title": "مشہور شخصیات", "titleEn": "Famous Personalities", "slos": ["ابو عبیدہ بن الجراح رضی اللہ عنہ", "موسیٰ بن نصیر", "سید عثمان مروندی (لعل شہباز قلندر)"] }
+        ], "examWeight": { "mcqs": 3, "crqs": 0, "total": 3 } }
+      ]
+    },
+    {
+      "id": "pakistan-studies",
+      "name": "Pakistan Studies",
+      "icon": "🇵🇰",
+      "color": "#27ae60",
+      "colorLight": "#e9f7ef",
+      "language": "en",
+      "totalMarks": 50,
+      "mcqMarks": 30,
+      "crqMarks": 14,
+      "erqMarks": 6,
+      "chapters": [
+        { "id": "ps-ch06", "number": 6, "title": "Economic Development", "topics": [
+          { "id": "6.1", "title": "Major Industries of Pakistan", "slos": ["Describe different kinds of industries", "Locate important industries on map", "Analyse factors for industry location", "Describe importance of cottage industries", "Evaluate reasons for economic disparity", "Suggest remedies for economic disparity"] },
+          { "id": "6.2", "title": "Trade and Commerce", "slos": ["Define trade, commerce, foreign exchange terms", "Explain importance of trade for economic development", "State Pakistan's main trading partners", "Discuss effect of changing trade trends"] },
+          { "id": "6.3", "title": "Transport and Communication", "slos": ["Describe modes of transport in Pakistan", "Assess advantages of different transport modes", "Locate ports and international airports on map", "Assess Gawadar port development"] }
+        ], "examWeight": { "mcqs": 5, "crqs": "3 marks (1 CRQ)", "erqs": "6 marks (choose 1 from 2 with Political Dev)", "total": 28 } },
+        { "id": "ps-ch07", "number": 7, "title": "Population", "topics": [
+          { "id": "7.1", "title": "Concepts and Characteristics", "slos": ["Define census, population growth, urbanization, migration", "Interpret population graphs and statistics", "Discuss population growth trends", "Explain factors contributing to population growth", "Evaluate reasons for population distribution variations"] },
+          { "id": "7.2", "title": "Population and Development", "slos": ["Analyse impact of population growth on education, health", "Discuss causes of population movements including migration"] }
+        ], "examWeight": { "mcqs": 5, "crqs": "3 marks (1 CRQ)", "total": 8 } },
+        { "id": "ps-ch08", "number": 8, "title": "Political Development in Pakistan 1947-2002", "topics": [
+          { "id": "8.1", "title": "Formative Phase (1947-58)", "slos": ["Discuss political changes during this era", "Discuss reasons for delay in constitution making"] },
+          { "id": "8.2", "title": "General Ayub Khan Era (1958-1969)", "slos": ["Discuss reasons for Martial Law", "Discuss agricultural and industrial reforms", "Analyse impact on economy", "Discuss reasons for fall of government"] },
+          { "id": "8.3", "title": "Fall of East Pakistan (1970-71)", "slos": ["Discuss tensions between East and West Pakistan", "Discuss Six Points of Mujib-ur-Rehman", "Evaluate events leading to separation"] },
+          { "id": "8.4", "title": "Zulfiqar Ali Bhutto Era (1971-1977)", "slos": ["Discuss reasons for coming to power", "Discuss reforms and their impact", "Analyse Simla Agreement"] },
+          { "id": "8.5", "title": "General Zia-ul-Haq Era (1977-1988)", "slos": ["Discuss reasons for taking over", "Discuss reforms: privatisation, Islamisation"] },
+          { "id": "8.6", "title": "Restoration of Civilian Rule (1988-1999)", "slos": ["Discuss political changes 1988-1999", "Discuss Benazir Bhutto's reforms", "Discuss Nawaz Sharif's reforms"] },
+          { "id": "8.7", "title": "General Pervez Musharraf Era (1999-2007)", "slos": ["Discuss reasons behind military coup", "Discuss economic reforms and their impact"] },
+          { "id": "8.8", "title": "2007 and Beyond", "slos": ["List political changes 2007-2017", "Elaborate developments for strengthening democracy"] }
+        ], "examWeight": { "mcqs": 11, "crqs": "3 marks (1 CRQ)", "erqs": "6 marks (choose 1 from 2 with Economic Dev)", "total": 28 } },
+        { "id": "ps-ch09", "number": 9, "title": "Society and Culture of Pakistan", "topics": [
+          { "id": "9.1", "title": "Cultural Components", "slos": ["Define culture, diversity, unity, national cohesion", "Identify major features of Pakistani culture", "Discuss elements influencing unity", "Describe popular festivals", "Discuss role of women in society", "Suggest measures for gender inequality", "Analyse problems of class differences"] },
+          { "id": "9.2", "title": "Languages of Pakistan", "slos": ["Trace origin of Urdu", "Explain reasons for choosing Urdu as national language", "List main regional languages", "Discuss development of provincial languages"] }
+        ], "examWeight": { "mcqs": 5, "crqs": "2 marks (1 CRQ)", "total": 7 } },
+        { "id": "ps-ch10", "number": 10, "title": "Pakistan in World Affairs", "topics": [
+          { "id": "10.1", "title": "Introduction to Foreign Policy", "slos": ["Define foreign policy", "Explain importance", "Explain principles of Pakistan's foreign policy"] },
+          { "id": "10.2", "title": "Pakistan's Relations with the World", "slos": ["Describe relations with China, USA, Saudi Arabia, Iran and India"] }
+        ], "examWeight": { "mcqs": 4, "crqs": "3 marks (1 CRQ)", "total": 7 } }
+      ]
+    }
+  ]
+}

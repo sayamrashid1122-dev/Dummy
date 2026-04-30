@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AKUEB Grade 10 Exam Prep</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" onclick="showHome()">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">AKUEB <span class="logo-highlight">Exam Prep</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="#" onclick="showHome()" class="nav-link active" id="nav-home">Home</a>
+                <a href="#" onclick="showSubjects()" class="nav-link" id="nav-subjects">Subjects</a>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#" onclick="showHome(); closeMobileMenu()">Home</a>
+            <a href="#" onclick="showSubjects(); closeMobileMenu()">Subjects</a>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <section class="page" id="page-home">
+        <div class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">AKU-EB SSC-II · Grade 10</div>
+                <h1>Ace Your <span class="gradient-text">Board Exams</span></h1>
+                <p class="hero-subtitle">Complete exam preparation platform for AKUEB Grade 10 students. Study with videos, notes, quizzes, and full mock papers — all aligned with the official syllabus.</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" id="stat-subjects">6</span>
+                        <span class="stat-label">Subjects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="stat-chapters">0</span>
+                        <span class="stat-label">Chapters</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="stat-topics">0</span>
+                        <span class="stat-label">Topics</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary btn-lg" onclick="showSubjects()">Start Studying →</button>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card fc1">⚛️ Physics</div>
+                <div class="floating-card fc2">🧪 Chemistry</div>
+                <div class="floating-card fc3">📐 Mathematics</div>
+                <div class="floating-card fc4">💻 Computer</div>
+                <div class="floating-card fc5">☪️ Islamiyat</div>
+                <div class="floating-card fc6">🇵🇰 Pak Studies</div>
+            </div>
+        </div>
+
+        <div class="container">
+            <h2 class="section-title">Choose Your Subject</h2>
+            <div class="subject-grid" id="subject-grid"></div>
+
+            <div class="features-section">
+                <h2 class="section-title">How It Works</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📖</div>
+                        <h3>Study Notes</h3>
+                        <p>Comprehensive notes for every topic, aligned with AKUEB SLOs</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎥</div>
+                        <h3>Video Lessons</h3>
+                        <p>Watch video explanations for each topic to understand concepts better</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">✅</div>
+                        <h3>MCQ Quizzes</h3>
+                        <p>Test your knowledge with 10-mark MCQ quizzes after each topic</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📝</div>
+                        <h3>Text Quizzes</h3>
+                        <p>Practice descriptive questions with 40-mark text quizzes</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📋</div>
+                        <h3>Full Mock Papers</h3>
+                        <p>Attempt complete exam papers matching the official AKUEB exam pattern</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3>Track Progress</h3>
+                        <p>Monitor your scores and track which topics you've completed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subject Page -->
+    <section class="page hidden" id="page-subject">
+        <div class="container">
+            <div class="breadcrumb" id="subject-breadcrumb"></div>
+            <div class="subject-header" id="subject-header"></div>
+            <div class="chapter-list" id="chapter-list"></div>
+            <div class="full-paper-section" id="full-paper-section">
+                <div class="full-paper-card">
+                    <div class="full-paper-icon">📋</div>
+                    <h3>Full Mock Paper</h3>
+                    <p>Attempt a complete exam paper covering all chapters, matching the official AKUEB exam pattern and mark distribution.</p>
+                    <button class="btn btn-primary" onclick="startFullPaper()">Start Full Paper</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Topic Page -->
+    <section class="page hidden" id="page-topic">
+        <div class="container">
+            <div class="breadcrumb" id="topic-breadcrumb"></div>
+            <div class="topic-header" id="topic-header"></div>
+            <div class="topic-content" id="topic-content"></div>
+        </div>
+    </section>
+
+    <!-- MCQ Quiz Page -->
+    <section class="page hidden" id="page-mcq-quiz">
+        <div class="container">
+            <div class="breadcrumb" id="mcq-breadcrumb"></div>
+            <div class="quiz-container" id="mcq-quiz-container"></div>
+        </div>
+    </section>
+
+    <!-- Text Quiz Page -->
+    <section class="page hidden" id="page-text-quiz">
+        <div class="container">
+            <div class="breadcrumb" id="text-quiz-breadcrumb"></div>
+            <div class="quiz-container" id="text-quiz-container"></div>
+        </div>
+    </section>
+
+    <!-- Full Paper Page -->
+    <section class="page hidden" id="page-full-paper">
+        <div class="container">
+            <div class="breadcrumb" id="paper-breadcrumb"></div>
+            <div class="quiz-container" id="full-paper-container"></div>
+        </div>
+    </section>
+
+    <!-- Results Page -->
+    <section class="page hidden" id="page-results">
+        <div class="container">
+            <div class="results-container" id="results-container"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>AKUEB Grade 10 Exam Preparation Platform | Aligned with AKU-EB SSC-II Syllabus</p>
+            <p class="footer-small">This is a study aid. For official resources visit <a href="https://examinationboard.aku.edu" target="_blank">examinationboard.aku.edu</a></p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
