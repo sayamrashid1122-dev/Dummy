@@ -38,22 +38,16 @@ function showPage(pageId) {
 
 function showHome() {
     location.hash = '';
-    showPage('page-home');
-    renderHome();
 }
 
 function showSubjects() {
     location.hash = '#subjects';
-    showPage('page-home');
-    document.getElementById('subject-grid')?.scrollIntoView({ behavior: 'smooth' });
 }
 
 function showSubject(subjectId) {
     currentSubject = subjectsData.find(s => s.id === subjectId);
     if (!currentSubject) return;
     location.hash = `#subject/${subjectId}`;
-    showPage('page-subject');
-    renderSubject();
 }
 
 function showTopic(chapterId, topicId) {
@@ -61,8 +55,6 @@ function showTopic(chapterId, topicId) {
     currentTopic = currentChapter.topics.find(t => t.id === topicId);
     if (!currentTopic) return;
     location.hash = `#topic/${currentSubject.id}/${chapterId}/${topicId}`;
-    showPage('page-topic');
-    renderTopic();
 }
 
 function handleHashNavigation() {
@@ -72,10 +64,13 @@ function handleHashNavigation() {
         renderHome();
     } else if (hash === 'subjects') {
         showPage('page-home');
+        renderHome();
+        setTimeout(() => document.getElementById('subject-grid')?.scrollIntoView({ behavior: 'smooth' }), 50);
     } else if (hash.startsWith('subject/')) {
         const subjectId = hash.split('/')[1];
         currentSubject = subjectsData.find(s => s.id === subjectId);
         if (currentSubject) { showPage('page-subject'); renderSubject(); }
+        else { showPage('page-home'); renderHome(); }
     } else if (hash.startsWith('topic/')) {
         const parts = hash.split('/');
         currentSubject = subjectsData.find(s => s.id === parts[1]);
@@ -804,7 +799,7 @@ function submitFullPaper() {
     const cards = container.querySelectorAll('.question-card');
 
     let cardIdx = 1 + quiz.questions.length; // Skip header + MCQs
-    if (quiz.crqs) {
+    if (quiz.crqs && quiz.crqs.length > 0) {
         cardIdx++; // Skip CRQ header
         quiz.crqs.forEach((q, i) => {
             if (cards[cardIdx]) {
@@ -817,7 +812,7 @@ function submitFullPaper() {
         });
     }
 
-    if (quiz.erqs) {
+    if (quiz.erqs && quiz.erqs.length > 0) {
         cardIdx++; // Skip ERQ header
         quiz.erqs.forEach((q, i) => {
             if (cards[cardIdx]) {
@@ -901,6 +896,7 @@ function showResults(data) {
 
 // ===== TIMER =====
 function startTimer(seconds, elementId) {
+    clearInterval(quizTimer);
     quizTimeLeft = seconds;
     updateTimerDisplay(elementId);
 
